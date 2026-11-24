@@ -1,0 +1,6 @@
+﻿Titre : Test de dureté sur rails Vignole
+Date : 28/11/2025
+Texte :
+Lors de ces travaux pratiques, nous avons utilisé un duromètre Vickers qui, en faisant une petite empreinte avec une pointe en diamant, permet de mesurer la dureté d'un matériau.
+
+Nous devions faire une moyenne puis, à l'aide de nombreux calculs, réussir à déterminer quel était le matériau étudié.

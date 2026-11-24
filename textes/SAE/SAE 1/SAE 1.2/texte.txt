@@ -1,0 +1,10 @@
+﻿Titre : Mise en plan du plateau et étude statique
+Date : 
+Texte :
+La SAé 1.2 consiste à réaliser deux tâches complémentaires autour du lève-moto manuel :
+
+Une partie Bureau d'études, où l'étudiant effectue la mise en plan du plateau du lève-moto avec les vues normalisées et une vue en perspective, en respectant les normes de dessin industriel.
+
+Une partie mécanique, où il applique le Principe Fondamental de la Statique (PFS) pour analyser les efforts et vérifier l'équilibre du système.
+
+Cette SAé permet de mettre en pratique des compétences techniques variées, du dessin industriel à l'analyse mécanique, tout en développant la rigueur, la précision et la capacité à relier la théorie à une application concrète.

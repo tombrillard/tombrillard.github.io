@@ -1,0 +1,6 @@
+﻿Titre : Essai de traction sur une plaque d'acier
+Date : 07/11/2025
+Texte :
+Lors de ces premiers travaux pratiques de SDM, j'ai appris à analyser un matériau de A à Z, à réaliser un essai de traction et à déterminer toutes les caractéristiques mécaniques d'un matériau en particulier.
+
+J'ai également appris à utiliser correctement une machine de traction manuelle.

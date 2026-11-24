@@ -1,0 +1,9 @@
+﻿Un fichier texte.txt par TP, à placer dans le dossier du TP (même arborescence que Portfolio).
+
+Format à respecter :
+Titre : titre du TP
+Date : JJ/MM/AAAA
+Texte :
+Premier paragraphe.
+
+Deuxième paragraphe (séparé par une ligne vide).

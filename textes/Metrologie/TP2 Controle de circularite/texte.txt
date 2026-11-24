@@ -1,0 +1,6 @@
+﻿Titre : Contrôle de circularité
+Date : 15/10/2025
+Texte :
+Lors de ces travaux pratiques, j'ai appris à utiliser différents instruments de mesure, comme un vérificateur de circularité numérique, un vérificateur d'alésage et un micromètre d'intérieur à trois touches.
+
+Grâce à ces outils, nous avons pu identifier les différents défauts des surfaces circulaires et déterminer la façon dont la pièce a été usinée. Cela permet également de vérifier sa conformité en fonction de son utilisation.

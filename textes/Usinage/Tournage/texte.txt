@@ -1,0 +1,8 @@
+﻿Titre : Usinage d'une pièce d'un lève-moto
+Date : 24/10/2025
+Texte :
+Durant ces travaux pratiques, j'ai d'abord appris les bases du tournage : le fonctionnement d'une machine de tournage, ses réglages, ainsi que la manière d'installer les mors, l'outil ou encore la contre-pointe.
+
+Ensuite, j'ai approfondi mes connaissances sur l'usinage d'une pièce afin d'obtenir les bonnes cotes, en apprenant à choisir l'outil adapté à chaque opération et à l'utiliser correctement.
+
+Enfin, après vérification à l'aide des différents outils de mesure de précision, la pièce s'est révélée conforme à sa description.

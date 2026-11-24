@@ -1,0 +1,4 @@
+﻿Titre : Moulage non-permanent au sable
+Date : 09/12/2025
+Texte :
+Lors de ces travaux pratiques, nous avons appris à fondre une pièce à partir de métal en fusion, avec un moule destructible en sable composé d'argile, de silice et d'additifs. Nous avons formé un canal de coulée, des évents et des masselottes, puis créé un moule sur SolidWorks.

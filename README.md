@@ -1,0 +1,177 @@
+# Portfolio site redesign — entire project
+
+This project’s pages, files, and uploads as this browser tab had them at export.
+Anything left out is listed below.
+
+## Contents
+
+- `Portfolio Tom Brillard.dc.html`
+- `assets/CV-Tom-Brillard.pdf`
+- `cv-page-1.png`
+- `cv2-page-1.png`
+- `github.md`
+- `image-slot.js`
+- `images/logo/cachet.png`
+- `images/logo/favicon-180.png`
+- `images/logo/favicon-32.png`
+- `images/logo/signature.png`
+- `site/assets/CV-Tom-Brillard.pdf`
+- `site/image-slot.js`
+- `site/images/bureau-etude/LISEZMOI.txt`
+- `site/images/cnd/LISEZMOI.txt`
+- `site/images/fonderie/1.jpg`
+- `site/images/fonderie/2.jpg`
+- `site/images/fonderie/3.jpg`
+- `site/images/fonderie/4.jpg`
+- `site/images/fonderie/5.jpg`
+- `site/images/fonderie/LISEZMOI.txt`
+- `site/images/logo/cachet.png`
+- `site/images/logo/favicon-180.png`
+- `site/images/logo/favicon-32.png`
+- `site/images/logo/signature.png`
+- `site/images/methode/LISEZMOI.txt`
+- `site/images/metrologie/LISEZMOI.txt`
+- `site/images/metrologie/bras-1.jpg`
+- `site/images/metrologie/bras-2.jpg`
+- `site/images/metrologie/mmt-1.jpg`
+- `site/images/metrologie/mmt-2.jpg`
+- `site/images/metrologie/tp1-1.jpg`
+- `site/images/metrologie/tp1-2.jpg`
+- `site/images/metrologie/tp2-1.jpg`
+- `site/images/metrologie/tp2-2.jpg`
+- `site/images/metrologie/tp2-3.jpg`
+- `site/images/metrologie/tp3-1.jpg`
+- `site/images/metrologie/tp3-2.jpg`
+- `site/images/metrologie/tp3-3.jpg`
+- `site/images/metrologie/tp4-1.jpg`
+- `site/images/outils/photoshop.png`
+- `site/images/outils/premiere.png`
+- `site/images/outils/solidworks-1.jpg`
+- `site/images/outils/solidworks-2.jpg`
+- `site/images/ppp/intro.jpg`
+- `site/images/profil/photo.jpg`
+- `site/images/programmation/LISEZMOI.txt`
+- `site/images/projets/LISEZMOI.txt`
+- `site/images/projets/intro.jpg`
+- `site/images/qui-suis-je/LISEZMOI.txt`
+- `site/images/sae/sae11-1.jpg`
+- `site/images/sae/sae12-1.jpg`
+- `site/images/sae/sae13-1.jpg`
+- `site/images/sae/sae13-2.jpg`
+- `site/images/sdm/durete-1.jpg`
+- `site/images/sdm/durete-2.jpg`
+- `site/images/sdm/durete-3.jpg`
+- `site/images/sdm/durete-4.jpg`
+- `site/images/sdm/traction-1.jpg`
+- `site/images/sdm/traction-2.jpg`
+- `site/images/sdm/traction-3.jpg`
+- `site/images/sdm/traction-4.jpg`
+- `site/images/soudage/LISEZMOI.txt`
+- `site/images/soudage/chalumeau-1.jpg`
+- `site/images/soudage/chalumeau-2.jpg`
+- `site/images/soudage/chalumeau-3.jpg`
+- `site/images/soudage/chalumeau-4.jpg`
+- `site/images/soudage/chalumeau-video.jpg`
+- `site/images/soudage/chalumeau-video.mp4`
+- `site/images/soudage/electrode-1.jpg`
+- `site/images/soudage/electrode-2.jpg`
+- `site/images/soudage/electrode-3.jpg`
+- `site/images/soudage/electrode-4.jpg`
+- `site/images/soudage/electrode-5.jpg`
+- `site/images/soudage/electrode-6.jpg`
+- `site/images/soudage/electrode-7.jpg`
+- `site/images/soudage/electrode-8.jpg`
+- `site/images/soudage/xwing-1.jpg`
+- `site/images/stage/intro.jpg`
+- `site/images/usinage/decoupe/plasma-1.jpg`
+- `site/images/usinage/decoupe/plasma-2.jpg`
+- `site/images/usinage/decoupe/plasma-video.jpg`
+- `site/images/usinage/decoupe/plasma-video.mp4`
+- `site/images/usinage/fraisage/1.jpg`
+- `site/images/usinage/fraisage/2.jpg`
+- `site/images/usinage/fraisage/3.jpg`
+- `site/images/usinage/fraisage/4.jpg`
+- `site/images/usinage/percage/1.jpg`
+- `site/images/usinage/percage/2.jpg`
+- `site/images/usinage/percage/3.jpg`
+- `site/images/usinage/percage/4.jpg`
+- `site/images/usinage/percage/5.jpg`
+- `site/images/usinage/percage/6.jpg`
+- `site/images/usinage/percage/7.jpg`
+- `site/images/usinage/percage/LISEZMOI.txt`
+- `site/images/usinage/percage/axe-sae2-1.jpg`
+- `site/images/usinage/percage/intro.jpg`
+- `site/images/usinage/tournage/1.jpg`
+- `site/images/usinage/tournage/2.jpg`
+- `site/images/usinage/tournage/3.jpg`
+- `site/images/usinage/tournage/4.jpg`
+- `site/images/usinage/tournage/5.jpg`
+- `site/images/usinage/tournage/6.jpg`
+- `site/images/usinage/tournage/7.jpg`
+- `site/images/usinage/tournage/8.jpg`
+- `site/images/usinage/tournage/9.jpg`
+- `site/images/usinage/tournage/LISEZMOI.txt`
+- `site/images/usinage/tournage/intro.jpg`
+- `site/images/usinage/tournage/licry-1.jpg`
+- `site/images/usinage/tournage/licry-2.jpg`
+- `site/images/usinage/tournage/licry-3.jpg`
+- `site/images/usinage/tournage/licry-4.jpg`
+- `site/images/usinage/tournage/licry-5.jpg`
+- `site/images/usinage/tournage/licry-6.jpg`
+- `site/images/usinage/tournage/licry-video.jpg`
+- `site/images/usinage/tournage/licry-video.mp4`
+- `site/images/usinage/tournage/tp-s2-1.jpg`
+- `site/images/usinage/tournage/tp-s2-2.jpg`
+- `site/images/usinage/tournage/tp-s2-3.jpg`
+- `site/index.html`
+- `site/support.js`
+- `support.js`
+- `textes/Fonderie/Moulage sable/texte.txt`
+- `textes/LISEZMOI.txt`
+- `textes/Metrologie/TP1 Controle dimensionnels/texte.txt`
+- `textes/Metrologie/TP2 Controle de circularite/texte.txt`
+- `textes/Metrologie/TP3 Controle sur colonne de mesure/texte.txt`
+- `textes/Metrologie/TP4 Controle d'etats de surface/texte.txt`
+- `textes/Outils Numeriques/Photoshop/texte.txt`
+- `textes/Outils Numeriques/Premiere Pro/texte.txt`
+- `textes/Outils Numeriques/Solidworks/texte.txt`
+- `textes/SAE/SAE 1/SAE 1.1/texte.txt`
+- `textes/SAE/SAE 1/SAE 1.2/texte.txt`
+- `textes/SAE/SAE 1/SAE 1.3/texte.txt`
+- `textes/SAE/SAE 2/SAE 2.1/texte.txt`
+- `textes/SAE/SAE 2/SAE 2.2/texte.txt`
+- `textes/SAE/SAE 2/SAE 2.3/texte.txt`
+- `textes/SAE/SAE 2/SAE 2.4/texte.txt`
+- `textes/SAE/SAE 2/SAE 2.5/texte.txt`
+- `textes/SDM/Durete/texte.txt`
+- `textes/SDM/Traction/texte.txt`
+- `textes/Soudage/Chalumeau/texte.txt`
+- `textes/Soudage/Electrode enrobee/texte.txt`
+- `textes/Usinage/Fraisage/texte.txt`
+- `textes/Usinage/Percage/texte.txt`
+- `textes/Usinage/Tournage/texte.txt`
+- `uploads/01-cachet.png`
+- `uploads/02-cachet-nom-en-haut.png`
+- `uploads/03-signature-horizontale.png`
+- `uploads/04-monogramme-pour-fond-sombre.png`
+- `uploads/04-monogramme.png`
+- `uploads/05-favicon-180.png`
+- `uploads/05-favicon-32.png`
+- `uploads/05-favicon-48.png`
+- `uploads/05-favicon-512.png`
+- `uploads/05-icone.png`
+- `uploads/CV stage BUT2-b6626fc0.pdf`
+- `uploads/CV stage BUT2.pdf`
+- `uploads/cv_file-1784645860908.pdf`
+- `uploads/logo_file-1791408297280-9xvi.png`
+- `uploads/logo_file-1791408300634-zoy3.png`
+- `uploads/logo_file-1791408302776-eyfr.png`
+
+## Viewing
+
+To view a page, start a local web server in this folder (for example `python3 -m http.server`), then open a page through it. These are the project’s own files, so a page that relies on the editor may not run from a folder.
+
+## Left out of this export
+
+This export leaves out files the editor keeps for its own use. It also leaves out hidden files
+(files whose names start with a dot), except the ones a page saves for itself.

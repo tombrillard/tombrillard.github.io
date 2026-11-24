@@ -1,0 +1,4 @@
+﻿Titre : Contrôle sur colonne de mesure
+Date : 05/11/2025
+Texte :
+Lors de ces travaux pratiques, j'ai appris à utiliser une colonne de mesure pour déterminer, à l'aide de calculs précis, d'autres dimensions qui ne peuvent pas être mesurées directement avec exactitude.

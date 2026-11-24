@@ -1,0 +1,4 @@
+﻿Titre : Soudage à l'électrode enrobée
+Date : 13/03/2026
+Texte :
+Pendant ces travaux pratiques, nous avons appris à souder correctement avec une électrode enrobée : essai sur plaque, puis soudure de deux plaques côte à côte ou avec un angle (ici 90°). Ce TP de 4 heures m'a permis de largement maîtriser cette compétence, utile dans différents aspects de l'industrie.

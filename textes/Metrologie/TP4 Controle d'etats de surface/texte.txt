@@ -1,0 +1,6 @@
+﻿Titre : Contrôle d'états de surface
+Date : 05/11/2025
+Texte :
+Lors de ces travaux pratiques, j'ai pu contrôler les différents états de surface de pièces tournées et fraisées en les comparant à une plaquette Rugotest, puis en utilisant un appareil de mesure d'état de surface accompagné d'un logiciel.
+
+De cette manière, j'ai pu étudier l'influence de certains paramètres de coupe sur l'état de surface d'une pièce usinée.

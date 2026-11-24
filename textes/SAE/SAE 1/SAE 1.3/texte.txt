@@ -1,0 +1,6 @@
+﻿Titre : Conception CAO d'une roulette
+Date : 
+Texte :
+Dans cette SAé, l'objectif est de concevoir en CAO (Conception Assistée par Ordinateur) une roulette destinée au lève-moto. L'étudiant doit respecter des cotes précises et produire un modèle 3D conforme aux exigences du cahier des charges.
+
+Ce travail développe la maîtrise des outils de modélisation, la rigueur dans le respect des tolérances et la capacité à anticiper les contraintes de fabrication.

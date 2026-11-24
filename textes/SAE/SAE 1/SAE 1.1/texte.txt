@@ -1,0 +1,6 @@
+﻿Titre : Analyse du lève-moto et schéma cinématique
+Date : 
+Texte :
+Cette SAé consiste à analyser le fonctionnement d'un lève-moto manuel simple. L'objectif est d'identifier les composants, les liaisons et les mouvements, puis de réaliser un schéma cinématique pour modéliser le mécanisme.
+
+Ce travail permet de comprendre les principes de levage et de stabilité, en appliquant les notions de cinématique et de dynamique vues en cours. Il développe la rigueur dans l'observation et la représentation normalisée, ainsi que la capacité à relier la théorie à une application concrète.
