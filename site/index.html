@@ -277,6 +277,36 @@
         </div>
       </sc-if>
 
+      <sc-if value="{{ active.docs }}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap:22px; margin:8px 0 12px;">
+          <sc-for list="{{ active.docs }}" as="doc" hint-placeholder-count="2">
+            <article style="background:#fff; border:1px solid #ebe1d0; border-radius:18px; overflow:hidden; display:flex; flex-direction:column;">
+              <a href="{{ doc.href }}" target="_blank" rel="noopener" aria-label="{{ doc.viewLabel }}" style="display:block; background:#f3ebdd; padding:24px 26px 0; text-decoration:none;">
+                <img src="{{ doc.thumb }}" alt="{{ doc.thumbAlt }}" loading="lazy" style="display:block; width:100%; height:280px; object-fit:cover; object-position:top; border-radius:8px 8px 0 0; box-shadow:0 8px 22px rgba(80,55,30,0.16);">
+              </a>
+              <div style="padding:20px 24px 24px; display:flex; flex-direction:column; gap:10px; flex:1;">
+                <div style="display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap;">
+                  <div style="font-family:'Newsreader',serif; font-size:11px; letter-spacing:0.28em; color:#b0634a; text-transform:uppercase;">{{ doc.kind }}</div>
+                  <div style="font-size:12px; font-weight:600; color:#b0634a; background:#f6e6dd; padding:4px 11px; border-radius:100px;">{{ doc.date }}</div>
+                </div>
+                <div style="font-family:'Newsreader',serif; font-size:23px; font-weight:500; line-height:1.2;">{{ doc.title }}</div>
+                <div style="font-size:13.5px; color:#8a8074;">{{ doc.issuer }}</div>
+                <div style="font-size:14px; color:#4a423a; line-height:1.6;">{{ doc.desc }}</div>
+                <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:2px;">
+                  <sc-for list="{{ doc.chips }}" as="chip" hint-placeholder-count="2">
+                    <div style="font-size:12px; color:#3a332c; background:#f3ebdd; padding:5px 11px; border-radius:100px;">{{ chip }}</div>
+                  </sc-for>
+                </div>
+                <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:auto; padding-top:10px;">
+                  <a href="{{ doc.href }}" target="_blank" rel="noopener" style="display:inline-block; background:#b0634a; color:#fff; font-weight:600; font-size:13.5px; padding:10px 20px; border-radius:100px; text-decoration:none;">Consulter</a>
+                  <a href="{{ doc.href }}" download="{{ doc.fileName }}" style="display:inline-block; color:#b0634a; font-weight:600; font-size:13.5px; padding:9px 19px; border-radius:100px; border:1px solid #dcae9b; text-decoration:none;">Télécharger (PDF)</a>
+                </div>
+              </div>
+            </article>
+          </sc-for>
+        </div>
+      </sc-if>
+
       <sc-if value="{{ active.projects }}" hint-placeholder-val="{{ false }}">
         <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:22px; margin-top:8px;">
           <sc-for list="{{ active.projects }}" as="proj" hint-placeholder-count="4">
@@ -321,6 +351,12 @@ const S = {
   'cv': { eyebrow: 'Curriculum vitae', title: 'Mon CV', isCv: true, paragraphs: [
     "Étudiant en 2ᵉ année de BUT Génie Mécanique et Productique à l'IUT de Nîmes, je recherche un stage d'avril à juin 2027 en bureau d'études, en production ou en méthodes. Formé à la CAO, à la lecture de plans et à la métrologie, j'ai aussi l'expérience du terrain : cadence, gestion de stock et travail en équipe. Curieux et rigoureux, je souhaite mettre ces acquis au service d'un projet industriel concret."
   ] },
+  'documents': { eyebrow: 'Profil', title: 'Documents importants', paragraphs: [
+    "Vous trouverez ici mes documents importants : mon relevé de notes le plus récent, ma certification en anglais et mes diplômes. Chaque document peut être consulté en ligne ou téléchargé au format PDF."
+  ], docs: [
+    { kind: 'Relevé de notes', title: 'BUT GMP — Semestre 3', issuer: 'IUT de Nîmes · Université de Montpellier', date: 'Décembre 2026', desc: "Relevé de notes provisoire du semestre 3, année 2026-2027.", chips: ['Provisoire', '2026 – 2027'], file: 'releve-notes-S3-2026-2027.pdf', thumb: 'releve-s3.jpg' },
+    { kind: 'Certification en anglais', title: 'Cambridge English Certificate — Niveau B1', issuer: 'Cambridge University Press & Assessment', date: 'Mars 2025', desc: "Niveau B1 du Cadre européen commun de référence pour les langues (CECRL), obtenu au lycée Dhuoda de Nîmes.", chips: ['CECRL B1', 'Anglais'], file: 'cambridge-english-B1.pdf', thumb: 'cambridge-b1.jpg' }
+  ].map(d => ({ ...d, href: IMG.replace(/images\/$/, '') + 'assets/documents/' + d.file, fileName: d.file, thumb: IMG + 'documents/' + d.thumb, thumbAlt: 'Aperçu du document — ' + d.title, viewLabel: 'Consulter le document : ' + d.title })) },
   'usinage': {
     eyebrow: 'Compétences techniques', title: 'Usinage',
     paragraphs: [
@@ -435,7 +471,17 @@ const S = {
       { title: "Mesure au bras de mesure", date: "19/05/2026", text: ["Lors de ces travaux pratiques, j'ai découvert le bras de mesure : un bras articulé que l'on manipule librement autour de la pièce, équipé d'un palpeur à son extrémité. À chaque contact avec une surface, la position du point est relevée dans l'espace.", "J'ai appris à le prendre en main et à palper correctement une pièce pour en mesurer les dimensions. Ce type d'outil est particulièrement utile pour contrôler des pièces volumineuses ou difficiles d'accès, directement sur le poste de travail."], images: [IMG + 'metrologie/bras-1.jpg', IMG + 'metrologie/bras-2.jpg'] },
       { title: "Machine à mesurer tridimensionnelle", date: "19/05/2026", text: ["Lors de ces travaux pratiques, j'ai utilisé une machine à mesurer tridimensionnelle (MMT), l'un des instruments de mesure les plus précis de l'atelier, pour contrôler une pièce."], images: [IMG + 'metrologie/mmt-1.jpg', IMG + 'metrologie/mmt-2.jpg'] }
     ] },
-  'bureau-etude': { eyebrow: 'Compétences techniques', title: "Bureau d'étude", paragraphs: ["Le bureau d'étude est le lieu de conception des pièces et systèmes mécaniques : modélisation 3D, mise en plan, cotation fonctionnelle et choix technologiques, avant leur fabrication."], image: true, imgId: 'img-be', imgPlaceholder: 'Photo — modélisation SolidWorks' },
+  'bureau-etude': { eyebrow: 'Compétences techniques', title: "Bureau d'étude", paragraphs: ["Le bureau d'étude est le lieu de conception des pièces et systèmes mécaniques : modélisation 3D, mise en plan, cotation fonctionnelle et choix technologiques, avant leur fabrication."], image: true, imgId: 'img-be', imgPlaceholder: 'Photo — modélisation SolidWorks',
+    tps: [
+      { title: "Guidage en rotation par roulements — pont de camion", date: "Octobre 2026", text: [
+        "Lors de ces travaux pratiques, nous avons étudié un pont-différentiel de camion Renault (RVI), qui transmet la puissance de la boîte de vitesses aux roues par un engrenage à denture hypoïde. L'objectif était d'analyser son guidage en rotation par roulements à rouleaux coniques, montés par paire et en opposition, et de comparer le montage en O, utilisé pour l'arbre d'entrée (pignon), au montage en X, utilisé pour la couronne.",
+        "Nous avons d'abord revu les notions clés : le centre mécanique d'un roulement conique, l'influence de la longueur de guidage, l'ajustement serré obligatoire de la bague tournante pour éviter qu'elle ne soit laminée, et le réglage de la précharge, qui rigidifie le guidage et prolonge la durée de vie des roulements.",
+        "Après avoir démonté l'ensemble, nous avons représenté l'arbre de sortie et l'arbre d'entrée avec leur guidage : ajustements des bagues, arrêts axiaux, réglage de la position axiale du pignon et de la couronne, réglage du jeu interne, rôle du troisième roulement dans un guidage hyperstatique et gamme d'assemblage. Nous avons terminé par l'analyse de la lubrification, des solutions d'étanchéité, des sécurités sur la visserie et des formes du carter."], images: [1, 2, 3, 4, 5].map(n => IMG + 'bureau-etude/pont-' + n + '.jpg') }
+    ] },
+  'qualite': { eyebrow: 'Compétences techniques', title: 'Qualité & gestion de projet', paragraphs: ["La qualité consiste à s'assurer qu'un produit ou un procédé répond aux exigences attendues, grâce à des outils de mesure et de suivi : capabilité (Cp, Cpk), cartes de contrôle, diagrammes de Pareto, Kanban, relevés sous Excel.", "La gestion de projet permet d'organiser le travail d'une équipe dans le temps : planification avec un diagramme de Gantt, répartition des tâches et suivi de l'avancement."], image: true, imgId: 'img-qualite', imgPlaceholder: 'Photo — qualité & gestion de projet',
+    tps: [{ title: "TP à venir", date: "", text: "Texte à venir." }] },
+  'dds': { eyebrow: 'Compétences techniques', title: 'DDS & mécanique', paragraphs: ["La mécanique permet de comprendre et de prévoir le comportement d'un système : statique, cinématique et dynamique, avec le principe fondamental de la statique (PFS) et celui de la dynamique (PFD) pour déterminer les efforts dans les liaisons.", "Le dimensionnement des structures (DDS) prend ensuite le relais : à partir de ces efforts, il permet de vérifier qu'une pièce résiste, en calculant les contraintes et les déformations en traction, flexion ou torsion, puis de choisir les sections et les matériaux avec un coefficient de sécurité adapté."], image: true, imgId: 'img-dds', imgPlaceholder: 'Photo — DDS & mécanique',
+    tps: [{ title: "TP à venir", date: "", text: "Texte à venir." }] },
   'programmation': { eyebrow: 'Compétences techniques', title: 'Programmation', paragraphs: ["La programmation, notamment sur machines à commande numérique (CN), permet de traduire un plan de fabrication en instructions machine pour usiner automatiquement une pièce avec précision et répétabilité."], image: true, imgId: 'img-prog', imgPlaceholder: 'Photo — pupitre CN' },
   'cnd': { eyebrow: 'Compétences techniques', title: 'CND — Contrôle Non Destructif', paragraphs: ["Le contrôle non destructif permet de détecter des défauts internes ou de surface sur une pièce (fissures, porosités) sans l'endommager, par exemple par ressuage ou ultrasons."], image: true, imgId: 'img-cnd', imgPlaceholder: 'Photo — contrôle par ressuage',
     tps: [
@@ -488,7 +534,8 @@ const S = {
         "Nous nous sommes aussi chargés de la partie électronique, avec une carte Arduino. La télécommande pilotait déjà directement la propulsion, mais pas le frein : nous avons donc écrit nous-mêmes le programme de commande du freinage, avec l'aide de nos professeurs puisque la programmation ne fait pas vraiment partie de notre cursus. Il nous a fallu un peu de persévérance, mais le frein a fini par fonctionner, et c'était une vraie satisfaction.",
         "Autour de cette électronique, nous avons conçu plusieurs pièces : un boîtier pour l'Arduino, dimensionné pour être le plus compact possible, un support de réservoir ajusté précisément à la seringue qui le constitue, et un support de capteur réglable en hauteur, comme on peut le voir sur la photo."], images: [IMG + 'sae/sae2/gestion-2.jpg', IMG + 'sae/sae2/gestion-1.jpg'] },
       { label: 'Course', title: 'Course finale', date: '18/06/2026', text: [
-        "Aboutissement du projet : après les derniers réglages, le dragster a pris le départ de la course finale avec ceux des autres équipes."], images: [IMG + 'sae/sae2/course-1.jpg', IMG + 'sae/sae2/course-2.jpg', IMG + 'sae/sae2/course-3.jpg', IMG + 'sae/sae2/course-4.jpg', IMG + 'sae/sae2/course-video-3.mp4', IMG + 'sae/sae2/course-video-1.mp4', IMG + 'sae/sae2/course-video-2.mp4'] },
+        "Aboutissement du projet : après les derniers réglages, le dragster a pris le départ de la course finale avec ceux des autres équipes.",
+        "Le projet s'est conclu par une soutenance individuelle, pour laquelle j'ai obtenu 13/20. Notre groupe comptait deux fois moins de membres que les autres, et une grande partie du travail a reposé sur mon camarade et moi. J'avais donc beaucoup à présenter pour une seule personne, et ma soutenance a dépassé le temps imparti. Au vu de ces conditions, je considère ce résultat comme satisfaisant, et je suis fier d'avoir mené le dragster jusqu'à la ligne de départ."], images: [IMG + 'sae/sae2/course-1.jpg', IMG + 'sae/sae2/course-2.jpg', IMG + 'sae/sae2/course-3.jpg', IMG + 'sae/sae2/course-4.jpg', IMG + 'sae/sae2/course-video-3.mp4', IMG + 'sae/sae2/course-video-1.mp4', IMG + 'sae/sae2/course-video-2.mp4'] },
       { label: 'SAE 2.4', title: "Analyse de performance d'une ligne de production", date: 'Semestre 2', text: [
         "Cette SAE, à part du projet Dragster, portait sur l'analyse d'une ligne de production en série composée de quatre postes : découpe plasma, pliage, usinage sur commande numérique et peinture. Nous disposions de 3 000 relevés sur dix jours, couvrant quatre machines, trois équipes, neuf opérateurs et plus de 9 900 pièces produites.",
         "À partir de ces données, nous avons calculé les indicateurs de pilotage d'un atelier : taux de disponibilité, de performance et de qualité, et donc le TRS, ainsi que la capabilité du procédé (Cp et Cpk).",
@@ -530,16 +577,16 @@ const S = {
   }
 };
 
-const TP_PAGES = ['tournage', 'percage', 'fraisage', 'decoupe', 'soudage', 'fonderie', 'sdm', 'metrologie', 'bureau-etude', 'programmation', 'cnd', 'sae1', 'sae2', 'sae3', 'outils'];
+const TP_PAGES = ['tournage', 'percage', 'fraisage', 'decoupe', 'soudage', 'fonderie', 'sdm', 'metrologie', 'bureau-etude', 'dds', 'qualite', 'programmation', 'cnd', 'sae1', 'sae2', 'sae3', 'outils'];
 
 const NAV = [
-  { name: 'Profil', items: ['qui-suis-je', 'cv'] },
-  { name: 'Compétences techniques', items: ['usinage', 'soudage', 'fonderie', 'sdm', 'metrologie', 'bureau-etude', 'programmation', 'cnd'] },
+  { name: 'Profil', items: ['qui-suis-je', 'cv', 'documents'] },
+  { name: 'Compétences techniques', items: ['usinage', 'soudage', 'fonderie', 'sdm', 'metrologie', 'bureau-etude', 'dds', 'qualite', 'programmation', 'cnd'] },
   { name: 'Parcours & projets', items: ['sae', 'ppp', 'projets', 'outils', 'stage'] }
 ];
 
 const LABELS = {
-  'qui-suis-je': 'Qui suis-je ?', 'cv': 'Mon CV', 'sdm': 'SDM', 'cnd': 'CND', 'ppp': 'PPP'
+  'qui-suis-je': 'Qui suis-je ?', 'cv': 'Mon CV', 'documents': 'Documents importants', 'sdm': 'SDM', 'cnd': 'CND', 'dds': 'DDS & mécanique', 'ppp': 'PPP'
 };
 const label = id => LABELS[id] || S[id].title;
 
@@ -612,7 +659,7 @@ class Component extends DCLogic {
       toggle: () => this.setState(s => ({ closedGroups: { ...(s.closedGroups || {}), [g.name]: !(s.closedGroups || {})[g.name] } })),
       items: g.items.map(id => {
         const on = cur === id;
-        const open = openI[id] ?? (on || curParent === id);
+        const open = !!S[id].children && (openI[id] ?? (on || curParent === id));
         return {
           open, chevronStyle: chev(open),
           toggle: (e) => { e && e.preventDefault(); this.setState(s => ({ openItems: { ...(s.openItems || {}), [id]: !open } })); },
